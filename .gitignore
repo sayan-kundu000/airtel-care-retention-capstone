@@ -1,0 +1,7 @@
+.env
+.venv/
+data/care.db
+data/care.db-journal
+__pycache__/
+*.pyc
+.pytest_cache/
